@@ -181,3 +181,22 @@ Latest verified test result: **6 passed** (`tests/test_workflow.py`).
 ## Internship Context
 
 Built as part of **Workora AI/ML Internship — Task 7** (AI Mini-App with Model Report), preserving the evaluation methodology established in Task 3.
+
+## 🌐 Live Demo
+
+**StudentPass AI** is deployed and publicly accessible!
+
+Try the interactive application:
+
+**[🚀 Launch StudentPass AI](https://studentpass-ai.streamlit.app/)**
+
+**Source Code:** [GitHub Repository](https://github.com/Renukaprasad-dev/Workora_StudentPassAI)
+
+Explore the application features:
+- Academic pass/fail probability prediction.
+- Interactive student input profiles.
+- Model performance and evaluation dashboard.
+- Model methodology and explainability.
+- Responsible AI and fairness considerations.
+
+*Note: This is an educational demonstration trained on synthetic student data, not a validated real-world academic decision system.*
